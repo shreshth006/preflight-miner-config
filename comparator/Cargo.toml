@@ -1,0 +1,21 @@
+[package]
+name = "preflight_comparator"
+version = "0.1.0"
+edition = "2021"
+description = "Telegraph V2 comparator module implementing the network's reference rule"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+# Embeds PREFLIGHT_FAMILY in a custom section so each family gets distinct
+# bytes (a wasm hash registers once); scoring is unchanged.
+family = []
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"
+codegen-units = 1
+strip = true
+
