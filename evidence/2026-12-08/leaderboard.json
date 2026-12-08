@@ -334,5 +334,33 @@
   "runner_up_score": 41.09,
   "most_wins_other": "txlens",
   "most_wins_other_count": 11
+ },
+ {
+  "epoch": 141,
+  "scored_from": "2026-12-08T05:49:34.994194Z",
+  "scored_to": "2026-12-08T07:44:44.786254Z",
+  "intents_scored": 134,
+  "miners": 1118,
+  "rank": 1,
+  "score": 80.03,
+  "wins": 26,
+  "runner_up": "txlens",
+  "runner_up_score": 66.88,
+  "most_wins_other": "txlens",
+  "most_wins_other_count": 22
+ },
+ {
+  "epoch": 142,
+  "scored_from": "2026-12-08T11:00:08.707883Z",
+  "scored_to": "2026-12-08T13:04:18.745009Z",
+  "intents_scored": 134,
+  "miners": 1138,
+  "rank": 1,
+  "score": 74.71,
+  "wins": 18,
+  "runner_up": "txlens",
+  "runner_up_score": 61.94,
+  "most_wins_other": "txlens",
+  "most_wins_other_count": 17
  }
 ]

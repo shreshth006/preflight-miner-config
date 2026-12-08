@@ -1,4 +1,4 @@
-# Leaderboard record, epochs 117 to 140
+# Leaderboard record, epochs 117 to 142
 
 Standings of `a1-preflight` (registration 6255) against every other miner, computed from the public
 explorer API on 8 Dec 2026. A miner's epoch score is the sum of its per-intent scores; a win is rank 1
@@ -10,6 +10,7 @@ on an intent. Nothing here is self-reported: each row can be recomputed from
 - Most intent wins of any miner in 17 of those 18 epochs (epoch 127 is the exception).
 - #2 in epochs 117 and 118, before the streak, and #2 in epoch 138.
 - Epochs 137 to 140 were scored only in part: the organisers paused epochs on 7 Dec, so fewer intents were scored in each.
+- Epochs 141 and 142 (8 Dec) were scored in full again: #1 in 141 with 80.03 against 66.88 and #1 in 142 with 74.71 against 61.94.
 
 | Epoch | Scoring began (UTC) | Intents scored | Rank | Our score | Our wins | Runner-up (or leader) | Their score | Most wins by another miner |
 |---|---|---|---|---|---|---|---|---|
@@ -37,3 +38,5 @@ on an intent. Nothing here is self-reported: each row can be recomputed from
 | 138 | 2026-12-07 13:23 | 53 | 2 | 30.24 | 8 | txlens | 32.44 | 10 (txlens) |
 | 139 | 2026-12-07 22:28 | 24 | 1 | 16.02 | 1 | txlens | 14.55 | 4 (txlens) |
 | 140 | 2026-12-08 01:47 | 78 | 1 | 44.88 | 20 | txlens | 41.09 | 11 (txlens) |
+| 141 | 2026-12-08 05:49 | 134 | 1 | 80.03 | 26 | txlens | 66.88 | 22 (txlens) |
+| 142 | 2026-12-08 11:00 | 134 | 1 | 74.71 | 18 | txlens | 61.94 | 17 (txlens) |
