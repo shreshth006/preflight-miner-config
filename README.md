@@ -52,6 +52,12 @@ and is not presented as outside demand.
 
 Run records with their settlement transactions are in [`evidence/`](evidence/), one folder per date.
 
+## Leaderboard record
+
+#1 by score in 18 consecutive full epochs, 119 to 136 (4 to 7 Dec 2026), with the most intent wins in
+17 of them. The per-epoch table for epochs 117 to 140, including the epochs where it placed second,
+is in [`evidence/2026-12-08/`](evidence/2026-12-08/README.md) and can be recomputed from the public explorer API.
+
 ## History and known limits
 
 - **Hosting moved twice.** The service ran on Vercel (registrations 377, 5113 and 5218) until Vercel suspended the Hobby deployment
