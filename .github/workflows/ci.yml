@@ -98,6 +98,39 @@ jobs:
           
           echo "All $WASM_COUNT WASM modules validated."
 
+  validate-evidence-json:
+    name: Validate evidence JSON files
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Parse all evidence/**/*.json
+        run: |
+          node -e "
+            import { readdirSync, readFileSync, statSync } from 'fs';
+            import { join } from 'path';
+            let count = 0;
+            function walk(dir) {
+              for (const name of readdirSync(dir)) {
+                const p = join(dir, name);
+                if (statSync(p).isDirectory()) walk(p);
+                else if (name.endsWith('.json')) {
+                  JSON.parse(readFileSync(p, 'utf8'));
+                  count++;
+                }
+              }
+            }
+            walk('evidence');
+            console.log('Validated ' + count + ' evidence JSON file(s).');
+          "
+
   manifest-diff:
     name: Report manifest changes
     runs-on: ubuntu-latest
